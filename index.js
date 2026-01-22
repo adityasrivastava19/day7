@@ -10,7 +10,7 @@ app=express();
 //  {
 //     return false ;
 //  }
-// }
+// } using the conditonal statement we can use the middle ware
 function valid(req,res,next )
 {
     const age=req.query.age;
@@ -36,4 +36,5 @@ app.get('ride2',function (req,res){
     })
 })
 app.listen(3000);
+
 console.log("server is running on port 3000");
